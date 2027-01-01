@@ -38,4 +38,4 @@ Example:
 
 Due to Haskell's laziness, `unused` will not be read.
 
-[vmchecker]: https://github.com/vmchecker/vmchecker "vmchecker"
+[vmchecker]: https://github.com/rosedu/vmchecker "vmchecker"
